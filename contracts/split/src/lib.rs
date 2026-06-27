@@ -1,3 +1,7 @@
+#[cfg(test)]
+mod tests {
+    mod invoice_lifecycle;
+}
 //! StellarSplit — on-chain invoice & payment splitting contract.
 
 #![no_std]
